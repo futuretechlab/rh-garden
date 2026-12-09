@@ -19,7 +19,7 @@ and shows exactly where it needs one more ingredient.
 
 1. Symmetry is free and is not enough.
 2. Symmetry plus one-sided square-root positivity is enough, and the proof is
-   four lines. The whole difficulty is the positivity.
+   short. The whole difficulty is the positivity.
 3. For curves the positivity is Hasse's bound, which comes from geometry, not
    from the change of representation. Modularity then transports it.
 4. For `ζ`, the Garden can state the positivity (screw-kernel PSD) but has no
