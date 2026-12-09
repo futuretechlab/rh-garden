@@ -71,3 +71,8 @@ import RHGarden.SuzukiRecoveryFloor
 import RHGarden.SuzukiRecoveryMarginBounds
 import RHGarden.SuzukiMomentBounds
 import RHGarden.ConditionalOnRH
+import RHGarden.Representation.LData
+import RHGarden.Representation.SymmetryAlone
+import RHGarden.Representation.Positivity
+import RHGarden.Representation.Hasse
+import RHGarden.Representation.Zeta

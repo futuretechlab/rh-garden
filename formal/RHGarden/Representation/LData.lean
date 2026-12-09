@@ -3,6 +3,8 @@ import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 /-!
+Copyright (c) 2026 Future Technologies Laboratory LLC.
+
 # Finite L-data and information-preserving changes of representation
 
 This file is the abstract layer of the "representation change" programme.

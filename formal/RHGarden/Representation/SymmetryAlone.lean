@@ -1,6 +1,8 @@
 import RHGarden.Representation.LData
 
 /-!
+Copyright (c) 2026 Future Technologies Laboratory LLC.
+
 # Symmetry alone does not force the critical line
 
 The finite-field analogue of the Davenport–Heilbronn phenomenon.
