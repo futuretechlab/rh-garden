@@ -40,9 +40,7 @@ def PowerSumBound (L : LData) (C : ℝ) : Prop :=
 
 theorem norm_q_div_conj (L : LData) (β : ℂ) :
     ‖(L.q : ℂ) / (starRingEnd ℂ) β‖ = L.q / ‖β‖ := by
-  first
-  | rw [norm_div, Complex.norm_conj, Complex.norm_of_nonneg L.q_pos.le]
-  | simp [norm_div, abs_of_pos L.q_pos]
+  rw [norm_div, Complex.norm_conj, Complex.norm_of_nonneg L.q_pos.le]
 
 /-- **Symmetry + one-sided positivity ⇒ critical line.** -/
 theorem onCriticalLine_of_symmetric_of_bound (L : LData) (hS : L.Symmetric)
@@ -55,9 +53,7 @@ theorem onCriticalLine_of_symmetric_of_bound (L : LData) (hS : L.Symmetric)
   obtain ⟨β, hβ, rfl⟩ := Multiset.mem_map.1 hmem
   have hβ0 : 0 < ‖β‖ := norm_pos_iff.2 (hne β hβ)
   rw [norm_q_div_conj]
-  first
-  | rw [le_div_iff₀ hβ0]
-  | rw [le_div_iff hβ0]
+  rw [le_div_iff₀ hβ0]
   calc Real.sqrt L.q * ‖β‖ ≤ Real.sqrt L.q * Real.sqrt L.q :=
         mul_le_mul_of_nonneg_left (hle β hβ) (Real.sqrt_nonneg _)
     _ = L.q := Real.mul_self_sqrt L.q_pos.le

@@ -107,6 +107,7 @@ theorem symmetric : F.toLData.Symmetric := by
   · rw [h, F.conj_β_of_conj_α_eq_α h]
     exact Multiset.pair_comm F.β F.α
   · rw [h, ← h, Complex.conj_conj]
+    rfl
 
 /-- When `conj α = β`, both eigenvalues have absolute value `√q`. -/
 theorem norm_eq_sqrt_of_conj (h : (starRingEnd ℂ) F.α = F.β) :
@@ -189,9 +190,7 @@ def curve5AffinePoints : Finset (ZMod 5 × ZMod 5) :=
   Finset.univ.filter (fun p => p.2 ^ 2 = p.1 ^ 3 + p.1 + 1)
 
 theorem curve5AffinePoints_card : curve5AffinePoints.card = 8 := by
-  first
-  | decide
-  | rfl
+  decide
 
 /-- Trace of Frobenius: `a = q + 1 - #E(𝔽₅)`, counting the point at infinity. -/
 theorem curve5_trace : (5 : ℤ) + 1 - ((curve5AffinePoints.card : ℤ) + 1) = -3 := by
@@ -205,7 +204,7 @@ def curve5 : FrobeniusPair where
   α := ⟨-3 / 2, Real.sqrt 11 / 2⟩
   β := ⟨-3 / 2, -(Real.sqrt 11 / 2)⟩
   sum_eq := by
-    apply Complex.ext <;> simp <;> norm_num
+    apply Complex.ext <;> simp
   prod_eq := by
     have h11 := Real.mul_self_sqrt (show (0 : ℝ) ≤ 11 by norm_num)
     apply Complex.ext <;> simp [Complex.mul_re, Complex.mul_im] <;> nlinarith
