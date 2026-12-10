@@ -76,3 +76,5 @@ import RHGarden.Representation.SymmetryAlone
 import RHGarden.Representation.Positivity
 import RHGarden.Representation.Hasse
 import RHGarden.Representation.Zeta
+import RHGarden.Representation.WeilBound
+import RHGarden.Representation.ZetaOneSided

@@ -21,7 +21,11 @@ The [representation-change layer](../REPRESENTATION.md) in
 `RHGarden/Representation/` proves that functional-equation symmetry alone does
 not force the critical line, that symmetry plus a one-sided square-root bound
 does, the Hasse instance with a checked curve over F_5, and RH as symmetry plus
-the Garden's screw-kernel positivity. Run `lake env lean AuditRepresentation.lean`.
+the Garden's screw-kernel positivity. It also proves Weil's power-sum lemma and
+the zeta half-plane form of the one-sided bound. Run
+`lake env lean AuditRepresentation.lean`. The separate package
+`../formal-alpoge` (Lean `v4.37.0-rc1`) feeds the one-sided bound of the
+community Lean development of Alpöge's proof into this layer.
 
 The [cumulative-moment audit](../SUZUKI_CUMULATIVE_MOMENTS.md) covers
 `SuzukiCumulativeMoment.lean`, `SuzukiGreedyMoment.lean`, and
