@@ -1,0 +1,24 @@
+import RHGarden.Representation.Zeta
+import RHGarden.Representation.Hasse
+import RHGarden.Representation.WeilBound
+import RHGarden.Representation.ZetaOneSided
+
+-- Copyright (c) 2026 Future Technologies Laboratory LLC.
+#print axioms RHGarden.Representation.norm_cpow_eq_sqrt_iff_re_eq_half
+#print axioms RHGarden.Representation.RepresentationChange.onCriticalLine_iff
+#print axioms RHGarden.Representation.symmetry_does_not_force_critical_line
+#print axioms RHGarden.Representation.representationChange_not_sufficient
+#print axioms RHGarden.Representation.LData.onCriticalLine_of_symmetric_of_bound
+#print axioms RHGarden.Representation.LData.onCriticalLine_iff_eigenvalueBound
+#print axioms RHGarden.Representation.onCriticalLine_of_symmetric_of_powerSumBound
+#print axioms RHGarden.Representation.FrobeniusPair.symmetric
+#print axioms RHGarden.Representation.FrobeniusPair.onCriticalLine_iff
+#print axioms RHGarden.Representation.offLinePair_violates_hasse
+#print axioms RHGarden.Representation.curve5AffinePoints_card
+#print axioms RHGarden.Representation.curve5_onCriticalLine
+#print axioms RHGarden.Representation.riemannHypothesis_iff_symmetry_and_positivity
+#print axioms RHGarden.Representation.weilBoundLemma
+#print axioms RHGarden.Representation.onCriticalLine_of_symmetric_of_powerSumBound'
+#print axioms RHGarden.Representation.norm_cpow_le_sqrt_iff_re_le_half
+#print axioms RHGarden.Representation.riemannHypothesis_of_symmetric_of_halfPlaneBound
+#print axioms RHGarden.Representation.riemannHypothesis_iff_zetaHalfPlaneBound
