@@ -16,11 +16,13 @@ kernel checked). So `riemannHypothesis_iff_symmetry_and_positivity` puts RH in
 the same "symmetry + positivity" form as `FrobeniusPair.onCriticalLine_iff`.
 
 What it does not do: supply the positivity. Over `𝔽_q` that comes from the
-geometry of the curve (Weil, Deligne, Bombieri–Stepanov). For `ζ` no source
-is known to the Garden. Alpöge's theta-lift proof, once imported, would
-provide it via `RHGarden.gardenOfRH`, whose `screwKernelPSD` field is exactly
-this positivity. Whether their argument is itself a positivity transferred
-along a representation change is the open conceptual question, not a Lean one.
+geometry of the curve (Weil, Deligne, Bombieri–Stepanov). The screw kernel is
+one RH-equivalent positivity; `ZetaOneSided.lean` gives the one that matches
+the finite-field theorem line by line, a zero-free half-plane
+(`ZetaHalfPlaneBound`). That is the form in which the community Lean
+development of Alpöge's proof states its main theorem (`New.grh`), and
+`formal-alpoge/` feeds it into the Garden through
+`riemannHypothesis_of_symmetric_of_halfPlaneBound`.
 
 There is no formal Davenport–Heilbronn counterexample here; the finite-field
 `symmetry_does_not_force_critical_line` plays that role.

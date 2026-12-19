@@ -1,0 +1,30 @@
+# Copyright (c) 2026 Future Technologies Laboratory LLC.
+#
+# Adapter package: connects the community Lean development of Alpöge's proof
+# (leanprover-community/riemann-hypothesis) to the RH Garden representation-change
+# layer. It uses that project's Lean and Mathlib pins, not the Garden's.
+#
+# The community project is expected as a local clone in vendor/riemann-hypothesis,
+# with its build cache restored there (see README.md). Lake then reuses that clone's
+# Mathlib, Tau Ceti and project builds instead of compiling ~300k lines again.
+
+name = "rh-garden-alpoge"
+defaultTargets = ["RHGardenAlpoge"]
+packagesDir = "vendor/riemann-hypothesis/.lake/packages"
+
+[[require]]
+name = "GRH"
+path = "vendor/riemann-hypothesis"
+
+# The Garden modules this package needs, compiled from ../formal with this
+# package's toolchain. Only modules whose imports stay inside Mathlib are used
+# (Xi, ZetaZeros, CriticalLine, Representation.*): the rest of the Garden
+# depends on Zeta23, which is still pinned to Lean v4.33.0-rc2.
+# Do not `lake build GardenCore`: its root imports the whole Garden.
+[[lean_lib]]
+name = "GardenCore"
+srcDir = "../formal"
+roots = ["RHGarden"]
+
+[[lean_lib]]
+name = "RHGardenAlpoge"

@@ -15,8 +15,9 @@ the point counts are `#C(𝔽_{qⁿ}) = qⁿ + 1 - pₙ` with `pₙ = Σ αⁿ`,
 square-root bound on point counts over every extension is a bound on power
 sums (`PowerSumBound`). Passing from power sums to individual eigenvalues is
 `WeilBoundLemma`, an elementary but nontrivial statement about finitely many
-complex numbers. It is recorded here as an explicit hypothesis, not proved and
-not assumed as an axiom: it is the next formal target in this folder.
+complex numbers. It is stated here as a `Prop` and proved in `WeilBound.lean`
+(`weilBoundLemma`), which also gives the unconditional
+`onCriticalLine_of_symmetric_of_powerSumBound'`.
 -/
 
 noncomputable section
@@ -72,8 +73,8 @@ end LData
 
 /-- Weil's lemma on power sums: a square-root bound on every power sum bounds
 each eigenvalue. True for every finite multiset (the generating function
-`Σ α T / (1 - α T)` must have no pole inside `|T| < 1/√q`). Stated, not
-proved; used only as an explicit hypothesis below. -/
+`Σ α T / (1 - α T)` must have no pole inside `|T| < 1/√q`). Proved as
+`weilBoundLemma` in `WeilBound.lean`. -/
 def WeilBoundLemma : Prop :=
   ∀ (L : LData) (C : ℝ), L.PowerSumBound C → L.EigenvalueBound
 
